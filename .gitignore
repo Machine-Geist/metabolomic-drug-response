@@ -1,0 +1,20 @@
+# Data: the project CSV (DepMap metabolomics + GDSC drug response) is included.
+# See data/README.md for how to recreate it from DepMap.
+
+# Cached drug models (regenerated on first notebook run).
+results/*.pkl
+
+# Notebook / Python cruft.
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Rendered HTML from Markdown previewers 
+*.html
+
+# R session artifacts
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
